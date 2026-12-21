@@ -1,0 +1,57 @@
+{
+  "id": "natsumito-pixel-dark",
+  "label": "Natsumito Pixel",
+  "mode": "dark",
+  "seeds": {
+    "background": "#131722",
+    "foreground": "#EEF2F7",
+    "primary": "#5EC7C2",
+    "primaryForeground": "#101920",
+    "codeForeground": "#F5B8E0",
+    "sidebar": "#10141E",
+    "card": "#1B2130",
+    "homeGlow": "#5EC7C230",
+    "border": "#FFFFFF14",
+    "cardBorder": "#5EC7C226",
+    "link": "#72DBD6",
+    "success": "#7BE0B8",
+    "warning": "#F6DFB0",
+    "error": "#F28BA8",
+    "sidebarStrong": "#0D1018",
+    "cardStrong": "#202738",
+    "borderStrong": "#FFFFFF24",
+    "cardBorderStrong": "#5EC7C242"
+  },
+  "syntax": {
+    "comment": "#8492A6",
+    "punctuation": "#B5C0D0",
+    "property": "#7AD9D4",
+    "deleted": "#F28BA8",
+    "inserted": "#7BE0B8",
+    "tag": "#F28AD0",
+    "constant": "#F6DFB0",
+    "number": "#F6DFB0",
+    "string": "#A8E6CF",
+    "attrName": "#F5B8E0",
+    "builtin": "#72DBD6",
+    "operator": "#CBD5E1",
+    "variable": "#EEF2F7",
+    "attrValue": "#A8E6CF",
+    "keyword": "#F28AD0",
+    "function": "#6FD4E0",
+    "className": "#F6DFB0",
+    "regex": "#F5B8E0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home_dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat_dark.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
