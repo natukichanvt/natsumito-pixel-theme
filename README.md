@@ -51,8 +51,8 @@ natsumito-pixel-theme/
 ├── assets/
 │   ├── home_dark.webp                  # Home ダーク壁紙 (504 KiB)
 │   ├── home_light.webp                 # Home ライト壁紙 (523 KiB)
-│   ├── chat_dark.webp                  # Chat ダーク壁紙 (1.96 MiB)
-│   └── chat_light.webp                 # Chat ライト壁紙 (1.64 MiB)
+│   ├── chat_dark.webp                  # Chat ダーク壁紙 (1.04 MiB)
+│   └── chat_light.webp                 # Chat ライト壁紙 (0.88 MiB)
 ├── preview/                            # README 用プレビュー画像
 ├── docs/CREDITS.md                     # 参考元クレジット
 ├── LICENSE                             # ライセンス（MIT + キャラ権利表記）
